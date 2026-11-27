@@ -1,8 +1,5 @@
 # signal-desk-nlp
 Text classifier for arXiv abstracts across 5 subject areas, comparing TF-IDF, BiLSTM and fine-tuned DistilBERT, with a stress test on 2020 abstracts and a Gradio demo
-The Signal Desk: arXiv Abstract Classifier
-
-NLP Capstone (Advanced Track), Epoch Zero Bootcamp.
 
 A system that reads a raw arXiv abstract, sorts it into a subject area, and reports how well it holds up when the data changes. Three models (classical, LSTM, fine-tuned Transformer) are trained on the same split, compared with macro-F1, and then stress-tested on abstracts from a different year.
 
@@ -20,10 +17,6 @@ Live demo	Gradio app returning the top 3 predicted classes with confidence
 Sources
 
 All texts are paper abstracts from arXiv, collected through the official arXiv API (arxiv Python package). The label is the paper's primary category, taken from arXiv itself, so no manual annotation was needed. Only abstracts, titles and arXiv IDs were collected; no personal data.
-
-Thank you to arXiv for use of its open access interoperability. arXiv API: https://info.arxiv.org/help/api/index.html
-
-Classes (5)
 
 cs.CL (computation and language), cs.CV (computer vision), cs.RO (robotics), stat.ML (machine learning, statistics), q-fin.ST (statistical finance).
 
